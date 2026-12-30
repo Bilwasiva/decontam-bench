@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decontam-bench"
+version = "1.0.0"
+description = "Zero-dependency multi-signal LLM benchmark contamination scanner (13-gram, 128-perm MinHash/LSH, AST identifier canonicalization, Min-K% Prob, exchangeability tests, and curriculum auditing)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Bilwasiva Basu Mallick", email = "basumallick.2@osu.edu"}
+]
+keywords = ["llm-evaluation", "data-contamination", "minhash", "lsh", "membership-inference", "benchmark-integrity", "synthetic-data"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://bilwasiva.github.io/projects/#spec=decontam-bench-oss"
+Repository = "https://github.com/Bilwasiva/decontam-bench"
+Issues = "https://github.com/Bilwasiva/decontam-bench/issues"
+
+[project.scripts]
+decontam-bench = "decontam_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

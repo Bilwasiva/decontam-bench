@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use DecontamBench in your LLM pretraining or evaluation integrity workflow, please cite it as below."
+title: "DecontamBench: Zero-Dependency Multi-Signal LLM Benchmark Contamination & Curriculum Auditor"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "MIT"
+repository-code: "https://github.com/Bilwasiva/decontam-bench"
+url: "https://bilwasiva.github.io/projects/#spec=decontam-bench-oss"
+authors:
+  - family-names: "Basu Mallick"
+    given-names: "Bilwasiva"
+    affiliation: "The Ohio State University & Independent AI Systems Research"
+    email: "basumallick.2@osu.edu"
